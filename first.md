@@ -1,1 +1,1 @@
-Welcome to the yyr wiki!
+hello！ everybody！  goodluck for you！
